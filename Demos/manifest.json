@@ -2,14 +2,14 @@
   "files": [
     {
       "filename": "Project_3d_Printer.zip",
-      "sha256": "ed1d9027606a8815b4ac1d038a2c91f23d6ff08456cc011bb1435cd2367cc655",
-      "size": 3878723
+      "sha256": "67fc1c280848090aaad8337807eb0b4d35d6648aa2b47ca277445f6032c4dbf1",
+      "size": 4000115
     },
     {
       "filename": "ebike_demo.zip",
-      "sha256": "b0e71f84229154c977bd4cf6e1f15d723990fa48d0d8d1d68daca86cd795729f",
-      "size": 2652754
+      "sha256": "19d3824b1834b80b5a540d78db09b7d806e4e0ba162cd30c647c8c6726108d92",
+      "size": 2572894
     }
   ],
-  "updated_at": "2026-12-05 22:58:52"
+  "updated_at": "2026-12-06 22:56:15"
 }
