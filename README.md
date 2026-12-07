@@ -201,6 +201,7 @@ AiDoGUI Designer 是一款面向嵌入式设备的 LVGL 界面设计工具，让
 
 - 官方网站：[https://aidogui.com](https://aidogui.com)
 - GitHub Releases：[https://github.com/aidogui/aidogui-designer/releases](https://github.com/aidogui/aidogui-designer/releases)
+- 国内加速下载地址：https://gitcode.com/aidogui/aidogui-designer/releases
 - 网盘下载
   - 下载地址1：https://www.guangyapan.com/s/1951307935048769588_arkZclS8wyMtssh-
   - 下载地址2：https://pan.quark.cn/s/f49be5b058cb
