@@ -9,7 +9,12 @@
       "filename": "ebike_demo.zip",
       "sha256": "19d3824b1834b80b5a540d78db09b7d806e4e0ba162cd30c647c8c6726108d92",
       "size": 2572894
+    },
+    {
+      "filename": "bluewatch.zip",
+      "sha256": "28beaed761e3909489e0c85208e8cb92c7a3333701a723fc4f9fa4406b191d1f",
+      "size": 42874771
     }
   ],
-  "updated_at": "2026-12-06 22:56:15"
+  "updated_at": "2026-12-14 13:13:48"
 }
