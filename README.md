@@ -48,6 +48,8 @@ AiDoGUI Designer 是一款面向嵌入式设备的 LVGL 界面设计工具，让
 - **所见即所得** —— 设计效果实时呈现，屏幕就在眼前，无需依赖想象
 
   ![AIUISTUDIO核心功能](./assets/gongnengtu-cn.jpg)
+  
+  ![image-20261218181644999](./assets/image-20261218181644999.png)
 
 ## ✨ 3.核心功能
 
