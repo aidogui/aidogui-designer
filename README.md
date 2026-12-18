@@ -21,9 +21,15 @@ AiDoGUI Designer 是一款面向嵌入式设备的 LVGL 界面设计工具，让
 
 ![image-20260927140953897](./assets/edit.png)
 
+![image-20261218131110034](./assets/image-20261218131110034.png)
+
 ## 🎯 2.为什么选择 AiDoGUI Designer
 
 - **AI 设计** —— 加入AI设计LVGL界面，用自然语言开发嵌入式界面，效率直接翻倍，关键开放接入能力，支持Codex、Claude Code、TRAE 、Cursor、DeepSeek Harness、WorkBuddy等外部AI工具接入，也提供内置AI 自定义API，满足各种AI编程需求
+
+- **分层设计** —— 分层设计实现跨页面控件共享，减少重复开发，优化资源占用，提升开发效率
+
+- **全局变量 条件事件** —— 全局变量驱动界面，条件事件赋予交互逻辑，无需编写复杂代码
 
 - **Figma设计稿导入** —— 首创支持Figma 设计稿一键导出到AiDoGUI Designer工程，效率翻倍
 

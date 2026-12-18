@@ -21,9 +21,15 @@ Whether you are an experienced LVGL engineer or a designer new to embedded inter
 
 ![image-20260927140953897](./assets/edit.png)
 
+![image-20261218131110034](./assets/image-20261218131110034.png)
+
 ## 🎯 2. Why Choose AiDoGUI Designer
 
 - **AI Design** — Design LVGL interfaces with AI and develop embedded interfaces using natural language, doubling efficiency. With open integration capabilities, it supports external AI tools such as Codex, Claude Code, TRAE, Cursor, DeepSeek Harness, and WorkBuddy, plus a built-in AI custom API to meet all kinds of AI coding needs
+
+- **Layered Design** — Layered design enables widget sharing across pages, reducing duplicate development, optimizing resource usage, and improving development efficiency
+
+- **Global Variables & Conditional Events** — Global variables drive the interface and conditional events power interaction logic, with no complex code required
 
 - **Figma Design Import** — First to support one-click export from Figma designs to an AiDoGUI Designer project, doubling your efficiency
 
@@ -201,6 +207,7 @@ General requirements: 4GB+ RAM and a WebGL-capable graphics driver.
 
 - Official Website: [https://aidogui.com](https://aidogui.com)
 - GitHub Releases: [https://github.com/aidogui/aidogui-designer/releases](https://github.com/aidogui/aidogui-designer/releases)
+- China-accelerated download: https://gitcode.com/aidogui/aidogui-designer/releases
 - Cloud Drive Downloads
   - Mirror 1: https://www.guangyapan.com/s/1951307935048769588_arkZclS8wyMtssh-
   - Mirror 2: https://pan.quark.cn/s/f49be5b058cb
