@@ -1,0 +1,13 @@
+1、https://cloud.siliconflow.cn/i/SsoIjmbi  实名认证获得16元，全模型可用
+服务地址：https://api.siliconflow.cn/v1/
+key:
+
+
+2、https://www.sensenova.cn/token-plan
+服务地址：https://token.sensenova.cn/v1
+
+    key:
+
+3、https://platform.agnes-ai.cn/    agnes
+服务地址：https://api.agnes-ai.cn/v1
+   key：
