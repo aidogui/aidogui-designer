@@ -1,6 +1,11 @@
 {
   "files": [
     {
+      "filename": "coffee.zip",
+      "sha256": "c2f2c8836202d8966efea96f57fe4cae42977f4ea1727f8db1b45c541e16506a",
+      "size": 9778596
+    },
+    {
       "filename": "Project_3d_Printer.zip",
       "sha256": "67fc1c280848090aaad8337807eb0b4d35d6648aa2b47ca277445f6032c4dbf1",
       "size": 4000115
@@ -16,5 +21,5 @@
       "size": 42874771
     }
   ],
-  "updated_at": "2026-12-14 13:13:48"
+  "updated_at": "2026-12-22 23:37:14"
 }
