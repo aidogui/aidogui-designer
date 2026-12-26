@@ -15,7 +15,7 @@
 
 LVGL (Light and Versatile Graphics Library) is one of the most popular open-source GUI frameworks in the embedded field, widely used in smartwatches, home appliance panels, automotive infotainment, industrial control screens, and other devices. However, the traditional LVGL development workflow requires manually writing interface layouts, styles, and event logic in C code, resulting in low development efficiency, difficult debugging, and poor visualization.
 
-AiDoGUI Designer is an LVGL interface design tool for embedded devices. You can complete your UI design just by "drag and drop" — no C code required. Enjoy a what-you-see-is-what-you-get design experience without writing a single line of C code. Once the design is done, export standard LVGL C source code with one click and integrate it directly into your embedded project, dramatically lowering the barrier to LVGL development. It also provides a built-in AI assistant plus external AI agents (Codex, Claude Code, TRAE, Cursor, etc.) that generate LVGL code from natural-language descriptions, greatly improving embedded UI development efficiency.
+AiDoGUI Designer is an LVGL interface design tool for embedded devices that supports multiple LVGL versions (8.4.0~9.6.1). You can complete your UI design just by "drag and drop" — no C code required. Enjoy a what-you-see-is-what-you-get design experience without writing a single line of C code. Once the design is done, export standard LVGL C source code with one click and integrate it directly into your embedded project, dramatically lowering the barrier to LVGL development. It also provides a built-in AI assistant plus external AI agents (Codex, Claude Code, TRAE, Cursor, etc.), so you can describe requirements in natural language and generate LVGL code automatically, greatly improving embedded UI development efficiency and truly unleashing productivity.
 
 Whether you are an experienced LVGL engineer or a designer new to embedded interfaces, AiDoGUI Designer turns your ideas into real, working screens quickly.
 
@@ -48,6 +48,8 @@ Whether you are an experienced LVGL engineer or a designer new to embedded inter
 - **Cross-Platform Support** — Supports Windows, macOS, and Linux; minimum Windows support is Win7 64-bit (supported in versions 1.6.0 and below; versions 2.0.0 and above require at least Win10). Many LVGL editors today no longer support the old Win7 system, but we still do.
 
 - **What You See Is What You Get** — Design results are shown in real time; the screen is right in front of you
+
+- **Multi-Version LVGL Support** — Supports the full LVGL range of 8.4.0 / 9.2.2 / 9.3.0 / 9.4.0 / 9.6.0 / 9.6.1, and you can switch versions at any time during design — very convenient
 
 ![AIUIStudio](./assets/gongnengtu-en.jpg)
 
@@ -107,7 +109,7 @@ Built-in **40+ LVGL widgets**, ready to drop in:
 
 ### ⚡ 3.7 Full Multi-Version LVGL Support
 
-- Supports LVGL **8.4.0 / 9.2.2 / 9.3.0 / 9.4.0 / 9.6.0**
+- Supports LVGL **8.4.0 / 9.2.2 / 9.3.0 / 9.4.0 / 9.6.0 / 9.6.1** — the full range of versions
 
 - Differences between versions are handled automatically — no need to redesign when switching versions
 
