@@ -35,6 +35,8 @@ Whether you are an experienced LVGL engineer or a designer new to embedded inter
 
 - **SquareLine Project Import** — First to support importing SquareLine projects, making it easy to migrate existing projects
 
+- **Ezz Studio & Guider Project Migration** — Supports migrating projects from multiple formats, so you can build on your existing work and continue development seamlessly
+
 - **Design Once, Run on Multiple Versions** — One interface works with multiple LVGL versions; let the tool handle the adaptation
 
 - **Offline Font & Image Converter** — Convert fonts and images even when offline, generating LVGL C arrays and binary (bin) formats anytime
@@ -48,6 +50,8 @@ Whether you are an experienced LVGL engineer or a designer new to embedded inter
 - **What You See Is What You Get** — Design results are shown in real time; the screen is right in front of you
 
 ![AIUIStudio](./assets/gongnengtu-en.jpg)
+
+![image-20261218181644999](./assets/image-20261218181644999.png)
 
 ## ✨ 3. Core Features
 
@@ -69,9 +73,9 @@ Whether you are an experienced LVGL engineer or a designer new to embedded inter
 
   ![image-20260927140437294](./assets/image-20260927140437294.png)
 
-### 🚀 3.3 One-Click SquareLine Project Import for Smooth Migration
+### 🚀 3.3 One-Click Import of SquareLine, Ezz Studio, and Guider Projects for Smooth Migration
 
-- Import **SquareLine Studio** projects directly for a smooth migration
+- Import **existing** projects directly for a smooth migration
 
   ![image-20260927140640221](./assets/image-20260927140640221.png)
 
@@ -123,6 +127,8 @@ Built-in **40+ LVGL widgets**, ready to drop in:
 - Touch and gesture interaction support, including swipe-to-switch-screens, just like a real device
 - Interaction animations reproduced faithfully — what you see is what you get
 
+  ![image-20261226162320458](./assets/image-20261226162320458.png)
+
 ### 🎞️ 3.10 Effortless Interaction Animations
 
 - Build coordinated multi-element animations visually, no animation code required
@@ -141,6 +147,8 @@ Built-in **40+ LVGL widgets**, ready to drop in:
 - Custom character sets and fonts for global display needs
 - Built-in font and image conversion tools to generate the resources you need in one click
 
+  ![image-20261226162356611](./assets/image-20261226162356611.png)
+
 ### 🎯 3.13 Interaction Logic Without Code
 
 - Configure interactions using common built-in actions, no programming required
@@ -148,6 +156,8 @@ Built-in **40+ LVGL widgets**, ready to drop in:
 - Easily link widgets together for coordinated behavior
 
 - Even complex logic can be done visually
+
+  ![image-20261226162418668](./assets/image-20261226162418668.png)
 
 ### 🔂 3.14 Project Reuse
 
