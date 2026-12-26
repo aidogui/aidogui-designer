@@ -75,13 +75,19 @@ Whether you are an experienced LVGL engineer or a designer new to embedded inter
 
   ![image-20260927140437294](./assets/image-20260927140437294.png)
 
-### 🚀 3.3 One-Click Import of SquareLine, Ezz Studio, and Guider Projects for Smooth Migration
+### 🚀 3.3 Timeline Animation
+
+   **Visual animation choreography system**
+
+  ![image-20261226201602050](./assets/image-20261226201602050.png)
+
+### 🚀 3.4 One-Click Import of SquareLine, Ezz Studio, and Guider Projects for Smooth Migration
 
 - Import **existing** projects directly for a smooth migration
 
   ![image-20260927140640221](./assets/image-20260927140640221.png)
 
-### 🎨 3.4 Drag-and-Drop Visual Design
+### 🎨 3.5 Drag-and-Drop Visual Design
 
 - Drag widgets from the component library onto the canvas, then place, resize, and align them with ease
 
@@ -93,7 +99,7 @@ Whether you are an experienced LVGL engineer or a designer new to embedded inter
 
   ![image-20261115172940445](./assets/image-20261115172940445.png)
 
-### 🧩 3.5 Rich Widget Library
+### 🧩 3.6 Rich Widget Library
 
 Built-in **40+ LVGL widgets**, ready to drop in:
 
@@ -101,13 +107,13 @@ Built-in **40+ LVGL widgets**, ready to drop in:
 - **Advanced Components** — Charts, gauges, progress bars, calendars, arcs, and more
 - **Custom Widgets** — Combine multiple widgets into reusable building blocks
 
-### ⚙️ 3.6 WYSIWYG Style Tuning
+### ⚙️ 3.7 WYSIWYG Style Tuning
 
 - Select a widget and tweak it in the panel to change its look — no need to memorize complex style property names
 - Set different styles for pressed, disabled, and other states
 - Save your favorite styles as templates and apply them to other widgets in one click
 
-### ⚡ 3.7 Full Multi-Version LVGL Support
+### ⚡ 3.8 Full Multi-Version LVGL Support
 
 - Supports LVGL **8.4.0 / 9.2.2 / 9.3.0 / 9.4.0 / 9.6.0 / 9.6.1** — the full range of versions
 
@@ -117,13 +123,13 @@ Built-in **40+ LVGL widgets**, ready to drop in:
 
   ![image-20261115173018403](./assets/image-20261115173018403.png)
 
-### 🔀 3.8 One-Click C Code Export
+### 🔀 3.9 One-Click C Code Export
 
 - Click "Export" to get standard LVGL C source code, bundled with resource files and build scripts
 - The code compiles directly and integrates seamlessly into your embedded project
 - Export PC simulator template projects to verify on your computer before flashing to hardware
 
-### ▶️ 3.9 Real-Device Preview (Run Mode)
+### ▶️ 3.10 Real-Device Preview (Run Mode)
 
 - Preview real running behavior on your computer without flashing to a device
 - Touch and gesture interaction support, including swipe-to-switch-screens, just like a real device
@@ -131,19 +137,19 @@ Built-in **40+ LVGL widgets**, ready to drop in:
 
   ![image-20261226162320458](./assets/image-20261226162320458.png)
 
-### 🎞️ 3.10 Effortless Interaction Animations
+### 🎞️ 3.11 Effortless Interaction Animations
 
 - Build coordinated multi-element animations visually, no animation code required
 - Multiple transitions to choose from, with real-time animation preview
 - Bring your interface to life and make it feel more responsive
 
-### 🎯 3.11 Interaction Logic Without Code
+### 🎯 3.12 Interaction Logic Without Code
 
 - Configure interactions using common built-in actions, no programming required
 - Easily link widgets together for coordinated behavior
 - Even complex logic can be done visually
 
-### 🌐 3.12 Multi-Language Interface Support
+### 🌐 3.13 Multi-Language Interface Support
 
 - One interface automatically adapts to Chinese, English, and more languages
 - Custom character sets and fonts for global display needs
@@ -151,7 +157,7 @@ Built-in **40+ LVGL widgets**, ready to drop in:
 
   ![image-20261226162356611](./assets/image-20261226162356611.png)
 
-### 🎯 3.13 Interaction Logic Without Code
+### 🎯 3.14 Interaction Logic Without Code
 
 - Configure interactions using common built-in actions, no programming required
 
@@ -161,7 +167,7 @@ Built-in **40+ LVGL widgets**, ready to drop in:
 
   ![image-20261226162418668](./assets/image-20261226162418668.png)
 
-### 🔂 3.14 Project Reuse
+### 🔂 3.15 Project Reuse
 
 - Supports modifying the project name and project storage location
 
@@ -169,7 +175,7 @@ Built-in **40+ LVGL widgets**, ready to drop in:
 
   ![image-20260927144023270](./assets/image-20260927144023270.png)
 
-### 🔒 3.15 Out of the Box, Fully Offline
+### 🔒 3.16 Out of the Box, Fully Offline
 
 - Install and start using immediately — no complex configuration, zero learning curve
 
@@ -177,7 +183,7 @@ Built-in **40+ LVGL widgets**, ready to drop in:
 
 - Meets corporate information security requirements, safe for internal enterprise development
 
-### 🛠️ 3.16 Standalone Font and Image Conversion Tools
+### 🛠️ 3.17 Standalone Font and Image Conversion Tools
 
 - Built-in standalone font conversion tool — no need for the LVGL online converter, generate font files locally
 
